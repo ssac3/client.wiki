@@ -29,8 +29,22 @@ module.exports = {
     'object-curly-spacing': 0,
     'object-curly-newline': 0,
     'react/self-closing-comp':0,
-    'comma-dangle': ['error', 'never'],
-    "arrow-parens": 0,
+    'comma-dangle': 0,
+    'arrow-parens': 0,
+    'keyword-spacing': 0,
+    'react/jsx-tag-spacing':0,
+    'key-spacing':0,
+    'quotes': 0,
+    'import/prefer-default-export':0,
+    'eol-last':0,
+    'import/newline-after-import':0,
+    'import/order':0,
+    'import/newline-after-import':0,
+    'import/prefer-default-export':0,
+    'react/jsx-no-useless-fragment':0,
+
+    'react/jsx-curly-brace-presence': 0, // jsx 내 불필요한 중괄호 금지
+
   },
 
   settings: {
