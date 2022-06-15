@@ -1,5 +1,7 @@
 ## eslint 설정
 ```javascript
+//.eslintrc.js
+ 
 module.exports = {
   env: {
     browser: true,
@@ -49,6 +51,7 @@ module.exports = {
 
 ## prettier 설정
 ```javascript
+// .prettierrc.js
 module.exports = {
   semi: true,
   trailingComma: "all",
