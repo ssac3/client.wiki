@@ -1,5 +1,3 @@
-# Commit Convention
-
 ## 형식
 > feat: #이슈번호 "커밋 메시지"
 
